@@ -1,0 +1,7 @@
+*.mp4
+*.wav
+frames/
+_raw/
+__pycache__/
+*.docx
+.DS_Store
